@@ -15,9 +15,9 @@
 
 import { BPS, runBars, type BarsState, type BuyInput, type OrderInput } from './vendor/makefun-bars.ts';
 
-const REBALANCE_EVERY = 6;
-const LOOKBACK = 6;
-const THRESHOLD = 0.35;
+const REBALANCE_EVERY = 6; // bars between target reviews
+const LOOKBACK = 6; // hours of slide the wick must reject
+const THRESHOLD = 0.35; // min score: wick share minus 3x the slide
 const MAX_HELD = 3;
 const WEIGHT_BPS = 2500n;
 const MAX_SLIPPAGE_BPS = 500;
